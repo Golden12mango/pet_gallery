@@ -1,0 +1,15 @@
+body{
+            background-color: rgb(255, 98, 98);
+        }
+        figure{
+            border: 2px solid rgb(124, 123, 61);
+            width: 200px;
+            padding: 20px;
+            background-color: rgb(248, 221, 133);
+            float: left;
+            font-family: "Audiowide", sans-serif;
+        }
+        h1{
+            font-family: "Ga Maamli", sans-serif;
+            color: rgb(250, 176, 127);
+        }
